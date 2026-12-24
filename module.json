@@ -1,0 +1,71 @@
+{
+  "module_id": "freebird.semantic-integration-extensions.finrep",
+  "module_type": "semantic_integrations",
+  "artefacts": [
+    {
+      "source_file": "artefacts/smcubes_artefacts/mapping_definition.csv",
+      "output_file": "artefacts/smcubes_artefacts/mapping_definition.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "mapping_definition",
+      "row_selector": "rows freebird.semantic-integrations.shared lacks",
+      "sha256": "57d12cc3e06f6076adf32bf8ccea598e92f291e25c053302fba70a06d25e7ce6"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/member_mapping.csv",
+      "output_file": "artefacts/smcubes_artefacts/member_mapping.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "member_mapping",
+      "row_selector": "rows freebird.semantic-integrations.shared lacks",
+      "sha256": "e50811cd2bc4823b4ef83e690a49610f97708158753cee0ffa48dd807a08e55a"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/member_mapping_item.csv",
+      "output_file": "artefacts/smcubes_artefacts/member_mapping_item.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "member_mapping_item",
+      "row_selector": "rows freebird.semantic-integrations.shared lacks",
+      "sha256": "b9687e17f0ea1e6694a3ffabea311c52e6f2af43657d524bee63a1877e1b7bbb"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/variable_mapping.csv",
+      "output_file": "artefacts/smcubes_artefacts/variable_mapping.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "variable_mapping",
+      "row_selector": "rows freebird.semantic-integrations.shared lacks",
+      "sha256": "dd5b5f3edabc725c408d48a646325f713f91860b5d38bbae889ce0534da20e45"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/variable_mapping_item.csv",
+      "output_file": "artefacts/smcubes_artefacts/variable_mapping_item.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "variable_mapping_item",
+      "row_selector": "rows freebird.semantic-integrations.shared lacks",
+      "sha256": "ee78a8b17658d8eca902a8f7fa823a126a6aacb7088c6ba3b432ee8da5c09c97"
+    }
+  ],
+  "notes": [
+    "What this release adds to freebird.semantic-integrations.shared, which stay as published."
+  ],
+  "artefact_paths": "module",
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.semantic-integrations.shared"
+    ]
+  },
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.semantic-integrations.shared": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integration-extensions.finrep",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.semantic-integrations.shared"
+  }
+}
